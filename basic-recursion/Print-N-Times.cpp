@@ -4,17 +4,19 @@ using namespace std;
 
 int cnt = 1;
 
-void Print(int n){
+void Print(int n , int number){
     if(cnt > n){
         return;
     }
-    cout << cnt;
+    cout << number;
     cnt++;
-    Print(n);
+    Print(n , number);
 }
 
 int main(){
     int n;
+    int number;
+    cin >> number;
     cin >> n;
-    Print(n);
+    Print(n , number);
 }
